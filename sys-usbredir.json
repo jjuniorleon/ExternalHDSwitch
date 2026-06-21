@@ -1,0 +1,51 @@
+{
+  "name": "sys-usbredir",
+  "author": "Antigravity",
+  "version": "1.0.0",
+  "title_id": "0x420000000000FF00",
+  "title_id_range_min": "0x420000000000FF00",
+  "title_id_range_max": "0x420000000000FF00",
+  "main_thread_stack_size": "0x4000",
+  "main_thread_priority": 48,
+  "default_cpu_id": 3,
+  "system_resource_size": "0x1000000",
+  "is_64_bit": true,
+  "address_space_type": 3,
+  "is_retail": true,
+  "pool_partition": 0,
+  "is_module": true,
+  "filesystem_access": {
+    "permissions": "0xffffffffffffffff"
+  },
+  "service_access": [
+    "fsp-srv",
+    "usb:hs"
+  ],
+  "kernel_capabilities": [
+    {
+      "type": "kernel_flags",
+      "value": {
+        "highest_thread_priority": 63,
+        "lowest_thread_priority": 24,
+        "highest_cpu_id": 3,
+        "lowest_cpu_id": 0
+      }
+    },
+    {
+      "type": "syscalls",
+      "value": {
+        "svcSetHeapSize": 1,
+        "svcExitProcess": 7,
+        "svcSleepThread": 11,
+        "svcCloseHandle": 22,
+        "svcWaitSynchronization": 26,
+        "svcCancelSynchronization": 28,
+        "svcConnectToNamedPort": 31,
+        "svcSendSyncRequest": 33,
+        "svcAcceptSession": 65,
+        "svcReplyAndReceive": 67,
+        "svcCreateEvent": 69
+      }
+    }
+  ]
+}
